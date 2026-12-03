@@ -1,0 +1,840 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Surprise I made u something</title>
+		<link
+			rel="icon"
+			type="image/x-icon"
+			href="https://file.garden/Z3nf4eZzZUtRPfhK/free%20layout%20assets/picnic/favicon.gifv"
+		/>
+		<style>
+			* {
+			     margin: 0;
+			     padding: 0;
+			     box-sizing: border-box;
+			 }
+
+			 body {
+			     font-family: 'MS PGothic', 'MS Gothic', sans-serif;
+			     background: url('images/grassgif.gif');
+			     background-size: cover;
+			     background-attachment: fixed;
+			     background-position: center;
+			     padding: 20px;
+			     color: #8b4049;
+			 }
+
+			 ::-webkit-scrollbar {
+			     width: 12px;
+			 }
+
+			 ::-webkit-scrollbar-track {
+			     background: #ffe8ed;
+			     border: 1px solid #e8b4b8;
+			     border-radius: 6px;
+			 }
+
+			 ::-webkit-scrollbar-thumb {
+			     background: #d91e4a;
+			     border-radius: 6px;
+			     border: 2px solid #fce8e8;
+			 }
+
+			 ::-webkit-scrollbar-thumb:hover {
+			     background: #ff8f9a;
+			 }
+
+			 .main-container {
+			     max-width: 900px;
+			     margin: 0 auto;
+			     background: #fff;
+			     border: 3px outset #cf8894;
+			     height: 85vh;
+			     min-height: 500px;
+			     display: flex;
+			     flex-direction: column;
+			     overflow: visible;
+			     position: relative;
+			     isolation: isolate;
+			     margin-top: 40px;
+			 }
+
+			 .container-decoration {
+			     position: absolute;
+			     pointer-events: none;
+			     z-index: 1000;
+			 }
+
+			 .container-decoration.top-left {
+			     top: -30px;
+			     left: -66px;
+			     width: 110px;
+			     height: 110px;
+			 }
+
+			 .container-decoration.middle-right {
+			     top: 20%;
+			     right: -30px;
+			     transform: translateY(-50%);
+			     width: 90px;
+			     height: 90px;
+			 }
+
+			 .container-decoration.bottom-right {
+			     bottom: 10px;
+			     right: 10px;
+			     width: 100px;
+			     height: 90px;
+			 }
+
+			 .container-decoration.top-middle {
+			     top: -78px;
+			     left: 600px;
+			     width: 150px;
+			     height: 110px;
+			 }
+
+			 .header {
+			     background: linear-gradient(to bottom, #ecf4e8 0%, #d4e8d4 100%);
+			     padding: 15px;
+			     border-bottom: 2px solid #c9e2c9;
+			     position: relative;
+			     z-index: 1;
+			 }
+
+			 .header-image {
+			     width: 100%;
+			     height: 120px;
+			     background: url('images/sunflowerheader.avif') center/cover;
+			     border: 2px solid #c9e2c9;
+			 }
+
+			 .site-title {
+			     position: absolute;
+			     top: 35px;
+			     left: 30px;
+			     background: rgba(255, 255, 255, 0.85);
+			     padding: 8px 15px;
+			     border: 2px dashed #b8d4b8;
+			     color: #64a302;
+			     font-size: 18px;
+			     font-weight: bold;
+			 }
+
+			 .site-subtitle {
+			     margin-top: 8px;
+			     font-size: 11px;
+			     color: #64a302;
+			 }
+
+			 .content-wrapper {
+			     display: flex;
+			     flex: 1;
+			     overflow: hidden;
+			     position: relative;
+			     z-index: 1;
+			 }
+
+			 .sidebar-left {
+			     width: 180px;
+			     background: #fef8f5;
+			     border-right: 2px solid #e8b4b8;
+			     overflow-y: auto;
+			     padding: 15px;
+			 }
+
+			 .sidebar-section {
+			     margin-bottom: 20px;
+			 }
+
+			 .sidebar-title {
+			     font-size: 13px;
+			     color: #c97679;
+			     font-weight: bold;
+			     margin-bottom: 8px;
+			     border-bottom: 1px solid #e8b4b8;
+			     padding-bottom: 4px;
+			 }
+
+			 .profile-box {
+			     background: #fff;
+			     border: 2px solid #e8b4b8;
+			     padding: 10px;
+			     margin-bottom: 10px;
+			 }
+
+			 .profile-image {
+			     width: 100%;
+			     height: 80px;
+			     background: linear-gradient(135deg, #ffd6d6 0%, #ffb8b8 100%);
+			     border: 2px solid #e8b4b8;
+			     margin-bottom: 8px;
+			     display: flex;
+			     align-items: center;
+			     justify-content: center;
+			     overflow: hidden;
+			 }
+
+			 .profile-image img {
+			     width: 100%;
+			     height: 100%;
+			     object-fit: cover;
+			 }
+
+			 .sidebar-text {
+			     font-size: 12px;
+			     color: #8b4049;
+			     line-height: 1.6;
+			 }
+
+			 .sidebar-link {
+			     color: #fc5b73;
+			     text-decoration: none;
+			     font-size: 13px;
+			     display: block;
+			     padding: 3px 0;
+			 }
+
+			 .sidebar-link:hover {
+			     text-decoration: underline;
+			     color: #c41831;
+			 }
+
+			 .main-content {
+			     flex: 1;
+			     overflow-y: auto;
+			     padding: 20px;
+			     background: url('https://file.garden/Z3nf4eZzZUtRPfhK/free%20layout%20assets/picnic/back2.jpg');
+			     background-size: 100% 100%;
+			     background-position: center;
+			     background-attachment: fixed;
+			     background-color: rgba(122, 144, 255, 0.4);
+			     background-blend-mode: lighten;
+			 }
+
+			 .post {
+			     margin-bottom: 25px;
+			     background: #fff;
+			     border: 2px groove #e68c99;
+			     padding: 15px;
+			     position: relative;
+			 }
+
+			 .post-content {
+			     font-size: 0.8em;
+			     color: #a3344a;
+			     line-height: 1.8;
+			     position: relative;
+			 }
+
+			 .post-decoration {
+			     position: absolute;
+			     top: -26px;
+			     right: -18px;
+			     width: 70px;
+			     height: 70px;
+			     pointer-events: none;
+			 }
+
+			 .post-date {
+			     font-size: 13px;
+			     color: #999;
+			     margin-bottom: 5px;
+			 }
+
+			 .post-title {
+			     font-size: 16px;
+			     color: #b50d2e;
+			     font-weight: bold;
+			     margin-bottom: 10px;
+			     border-left: 4px solid #d98b8e;
+			     padding-left: 8px;
+			 }
+
+			 .post-image {
+			     width: 100%;
+			     max-width: 300px;
+			     height: 250px;
+			     background: linear-gradient(135deg, #ffe8e8 0%, #ffd6d6 100%);
+			     border: 2px inset #ffd4da;
+			     margin: 10px 0;
+			     display: flex;
+			     align-items: center;
+			     justify-content: center;
+			     overflow: hidden;
+			 }
+
+			 .post-image img {
+			     width: 100%;
+			     height: 100%;
+			     object-fit: fill;
+			 }
+
+			 .post-footer {
+			     margin-top: 10px;
+			     padding-top: 8px;
+			     border-top: 1px dotted #e8b4b8;
+			     font-size: 11px;
+			     color: #999;
+			 }
+
+			 .sidebar-right {
+			     width: 180px;
+			     background: #fef8f5;
+			     border-left: 2px solid #e8b4b8;
+			     overflow-y: auto;
+			     padding: 15px;
+			 }
+
+			 .calendar {
+			     background: #fff;
+			     border: 2px dashed #709e28;
+			     padding: 10px;
+			     margin-bottom: 15px;
+			 }
+
+			 .calendar-header {
+			     text-align: center;
+			     font-size: 12px;
+			     color: #539c10;
+			     margin-bottom: 8px;
+			     font-weight: bold;
+			     display: flex;
+			     justify-content: space-between;
+			     align-items: center;
+			 }
+
+			 .calendar-nav {
+			     cursor: pointer;
+			     color: #83b03e;
+			     user-select: none;
+			 }
+
+			 .calendar-nav:hover {
+			     color: #507d09;
+			 }
+
+			 .calendar-grid {
+			     display: grid;
+			     grid-template-columns: repeat(7, 1fr);
+			     gap: 2px;
+			     font-size: 10px;
+			     text-align: center;
+			 }
+
+			 .calendar-day {
+			     padding: 2px;
+			     color: #476b0e;
+			 }
+
+			 .calendar-day.header {
+			     color: #79960f;
+			     font-weight: bold;
+			 }
+
+			 .calendar-day.today {
+			     background: #d0eb71;
+			     border-radius: 3px;
+			 }
+
+			 .calendar-day.other-month {
+			     color: #c7cfae;
+			 }
+
+			 .button-section {
+			     background: #fff;
+			     border: 2px solid #e8b4b8;
+			     padding: 15px;
+			     text-align: center;
+			     margin-bottom: 15px;
+			 }
+
+			 .button-title {
+			     font-size: 13px;
+			     color: #c97679;
+			     font-weight: bold;
+			     margin-bottom: 10px;
+			 }
+
+			 .button-image {
+			     display: inline-block;
+			     transition: transform 0.2s ease;
+			 }
+
+			 .button-image:hover {
+			     transform: scale(1.05);
+			 }
+
+			 .button-image img {
+			     width: 88px;
+			     height: 31px;
+			     border: 1px solid #e8b4b8;
+			     display: block;
+			 }
+
+			 .footer {
+			     background: linear-gradient(to bottom, #ecf4e8 0%, #d4e8d4 100%);
+			     border-top: 2px solid #c9e2c9;
+			     padding: 10px 15px;
+			     text-align: center;
+			     font-size: 13px;
+			     color: #3d731e;
+			     position: relative;
+			     z-index: 1;
+			 }
+
+			 .footer-links {
+			     margin-top: 5px;
+			 }
+
+			 .footer-link {
+			     color: #3d731e;
+			     text-decoration: none;
+			     margin: 0 5px;
+			 }
+
+			 .footer-link:hover {
+			     text-decoration: underline;
+			 }
+
+			 li {
+			     list-style-image: url('images/shortdingle.webp');
+			     margin-left: 30px;
+			 }
+
+			 a {
+			     text-decoration: none;
+			     color: #2e9c16;
+			     transition: all 0.3s ease;
+			     position: relative;
+			 }
+
+			 a:hover {
+			     text-decoration-line: underline;
+			     text-decoration-style: wavy;
+			     color: #1f6b0f;
+			     text-shadow: 0 0 8px rgba(46, 156, 22, 0.3);
+			 }
+
+			 /* this makes it mobile-friendly */
+			 @media (max-width: 768px) {
+			     body {
+			         padding: 5px;
+			     }
+
+			     .main-container {
+			         height: auto;
+			         min-height: 100vh;
+			         border-width: 2px;
+			     }
+
+			     /* this hides the pngs in mobile idk how to fix that problem yet so you're gonna have to deal with hit for now */
+			     .container-decoration {
+			         display: none;
+			     }
+
+			     .header {
+			         padding: 10px;
+			     }
+
+			     .header-image {
+			         height: 80px;
+			     }
+
+			     .site-title {
+			         position: static;
+			         margin-top: 10px;
+			         font-size: 14px;
+			         padding: 6px 10px;
+			     }
+
+			     .site-subtitle {
+			         font-size: 10px;
+			     }
+
+			     .content-wrapper {
+			         flex-direction: column;
+			     }
+
+			     .sidebar-left,
+			     .sidebar-right {
+			         width: 100%;
+			         border: none;
+			         border-top: 2px solid #e8b4b8;
+			         max-height: none;
+			         overflow: visible;
+			         padding: 10px;
+			     }
+
+			     .sidebar-left {
+			         order: 2;
+			     }
+
+			     .main-content {
+			         order: 1;
+			         padding: 10px;
+			         background-attachment: scroll;
+			     }
+
+			     .sidebar-right {
+			         order: 3;
+			     }
+
+			     .post {
+			         padding: 10px;
+			         margin-bottom: 15px;
+			     }
+
+			     .post-decoration {
+			         width: 30px;
+			         height: 30px;
+			         top: -3px;
+			         right: -3px;
+			     }
+
+			     .post-image {
+			         max-width: 100%;
+			         height: 200px;
+			     }
+
+			     .calendar-grid {
+			         font-size: 9px;
+			     }
+
+			     .footer {
+			         font-size: 11px;
+			         padding: 8px 10px;
+			     }
+			 }
+
+			 /* this makes it mobile-friendly too */
+
+			 @media (max-width: 480px) {
+			     .main-container {
+			         border-width: 1px;
+			     }
+
+			     .header-image {
+			         height: 60px;
+			     }
+
+			     .site-title {
+			         font-size: 12px;
+			     }
+
+			     .post-title {
+			         font-size: 14px;
+			     }
+
+			     .post-content {
+			         font-size: 0.75em;
+			     }
+			 }
+		</style>
+	</head>
+	<body>
+		<div class="main-container">
+			<img
+				src="images/snota.pnj"
+				alt="a snail like mota..."
+				class="container-decoration top-left"
+			/>
+			<img
+				src="images/flower.pnj"
+				alt="some sunflowers"
+				class="container-decoration middle-right"
+			/>
+			<img
+				src="images/sundingle.png"
+				alt=""
+				class="container-decoration bottom-right"
+			/>
+			<img
+				src="images/poopoopoo.png"
+				alt="a dingle drooling"
+				class="container-decoration top-middle"
+			/>
+
+			<div class="header">
+				<div class="header-image"></div>
+				<div class="site-title">
+					Hyalloooo it's Motaberrie!
+					<div class="site-subtitle">
+						Bright as a sunflower, I eat chip and draw art
+					</div>
+				</div>
+			</div>
+
+			<div class="content-wrapper">
+				<!-- left sidebar -->
+				<div class="sidebar-left">
+					<div class="sidebar-section">
+						<div class="sidebar-title">Quick profile</div>
+						<div class="profile-box">
+							<div class="profile-image">
+								<img src="images/motashy.gif" />
+							</div>
+							<div class="sidebar-text">
+								Seems to be willing.
+								<br />
+								Hope this gets a follow-up.
+							</div>
+						</div>
+					</div>
+
+					<div class="sidebar-section">
+						<div class="sidebar-title">Menu (these links don't go anywhere yet)</div>
+						<a href="#" class="sidebar-link">→ TOP</a>
+						<a href="#" class="sidebar-link">→ Webmaster</a>
+						<a href="#" class="sidebar-link">→ Guestbook</a>
+						<a href="#" class="sidebar-link">→ Link 1</a>
+						<a href="#" class="sidebar-link">→ Link 2</a>
+					</div>
+
+					<div class="sidebar-section">
+						<div class="sidebar-title">My Links!</div>
+						<a
+							href="https://www.twitch.tv/motaberrie"
+							class="sidebar-link"
+						>
+							→ I stream hereeee
+						</a>
+						<a href="https://x.com/motaberrie" class="sidebar-link">
+							→ Art twitter hereeee
+						</a>
+						<a href="https://x.com/motabewwie" class="sidebar-link">
+							→ Vtuber twitter hereeeee
+						</a>
+					</div>
+				</div>
+
+				<!-- main content -->
+				<div class="main-content">
+					<div class="post">
+						<img
+							src="images/appal.pnj"
+							alt=""
+							class="post-decoration"
+						/>
+
+						<div class="post-date">10/20/26</div>
+						<div class="post-title">Happy Anni!!!!</div>
+						<div class="post-content">
+							Hello. Motaberrie.
+							<br />
+							It has been. Some years now. I know u've been iffy
+							about streaming and that's okay LOL I just
+							want you to know that u r my favorite little corner of
+							the internet to be on and I'll always be glad u
+							decided to start streaming #eulogy
+							<br />
+							In all seriousness, thank you for being my friend; I
+							had a lot of fun at offkai hanging with you and the
+							dingles, and even just thinkin about the memories
+							puts a dumb smile on my face LOL. Anywhoooooo, ur a
+							lot of fun to hang around with, and as a small token
+							of my appreciation for the fun, here's a little
+							website for ya. It's nothin fancy LOL literally just
+							a template that I tweaked some + a gorjus BG drawn
+							and animated by our very own luvly @caprisu + awesum
+							doodles from JeffersonChina 88888888
+							<div class="post-image">
+								<img src="images/twins.png" />
+							</div>
+							I'll do some more work with ya on ur shiny new
+							website anytime, and of course, happy anni to my
+							favorite strimmer
+							<br />
+							Your biggest fan and friend,
+							<br />
+							- Tangyo
+							<br />
+							<br />
+							P.S.
+							<br />
+							I was supposed to say this earlier but then I forgot
+							LOL....u...are the fabrich of our fire
+							emlem....heart emoji heart emoji fire emoji
+						</div>
+						<div class="post-footer">Poopoo</div>
+					</div>
+
+					<div class="post">
+						<img
+							src="images/appal.pnj"
+							alt=""
+							class="post-decoration"
+						/>
+
+						<div class="post-date">11/20/25</div>
+						<div class="post-title">Rules from electric-tenshi</div>
+						<div class="post-content">
+							<ul>
+								<li>
+									Please do not sell/resell this layout. It's
+									free and always will be free.
+								</li>
+								<li>
+									Do not remove the credit in the footer. You
+									can add whatever in it, as long as the
+									footer's credit remains intact.
+								</li>
+								<li>
+									Otherwise, you can change whatever aspect
+									you want in this layout!
+								</li>
+							</ul>
+							<br />
+							If you have any inquires, just hit me up at
+							<a href="https://electric-tenshi.nekoweb.org/">
+								my website here!
+							</a>
+							I'll try to respond as soon as I'm able to!
+						</div>
+						<div class="post-footer">Have fun!</div>
+					</div>
+					<!-- here for easy copy-paste! -->
+
+					<!-- ADD MORE POSTS HERE -->
+				</div>
+
+				<!--rightsidebar -->
+				<div class="sidebar-right">
+					<div class="sidebar-section">
+						<div class="sidebar-title">Calendar</div>
+						<div class="calendar">
+							<div class="calendar-header">
+								<span class="calendar-nav" id="prevMonth">
+									◀
+								</span>
+								<span id="calendarTitle"></span>
+								<span class="calendar-nav" id="nextMonth">
+									▶
+								</span>
+							</div>
+							<div class="calendar-grid" id="calendarGrid"></div>
+						</div>
+					</div>
+
+					<!-- your site button. change it to your own -->
+					<div class="sidebar-section">
+						<div class="sidebar-title">Link Back</div>
+						<div class="button-section">
+							<div class="button-title">
+								Link to my site, just save this button to your
+								server!
+							</div>
+							<a href="#" class="button-image">
+								<img
+									src="https://file.garden/Z3nf4eZzZUtRPfhK/free%20layout%20assets/picnic/button.png"
+									alt="Link button"
+								/>
+							</a>
+						</div>
+					</div>
+
+					<div class="sidebar-section">
+						<div class="sidebar-title"># of Visiting Dingles:</div>
+						<script type="text/javascript" src="https://counter.websiteout.com/js/24/0/0/0"></script>
+					</div>
+				</div>
+			</div>
+
+			<!-- footer. DO NOT REMOVE THE CREDIT! -->
+			<div class="footer">
+				© 2025 electric-tenshi. background by
+				<a href="https://x.com/caprisuh">caprisun</a>
+				<div class="footer-links">
+					<a href="#" class="footer-link">you can</a>
+					|
+					<a href="#" class="footer-link">add links</a>
+					|
+					<a href="#" class="footer-link">here too</a>
+				</div>
+			</div>
+		</div>
+
+		<script>
+			// Calendar script NEW!!!
+			let currentDate = new Date();
+
+			function generateCalendar(year, month) {
+			    const calendarGrid = document.getElementById('calendarGrid');
+			    const calendarTitle = document.getElementById('calendarTitle');
+
+			    // Clear existing calendar
+			    calendarGrid.innerHTML = '';
+
+			    // Set title
+			    const prevMonth = month === 0 ? 12 : month;
+			    const nextMonth = month === 11 ? 1 : month + 2;
+			    calendarTitle.textContent = `${String(prevMonth).padStart(2, '0')} | ${year}/${String(month + 1).padStart(2, '0')} | ${String(nextMonth).padStart(2, '0')}`;
+
+			    // Add day headers
+			    const dayHeaders = ['日', '月', '火', '水', '木', '金', '土'];
+			    dayHeaders.forEach(day => {
+			        const dayElement = document.createElement('div');
+			        dayElement.className = 'calendar-day header';
+			        dayElement.textContent = day;
+			        calendarGrid.appendChild(dayElement);
+			    });
+
+			    // Get first day of month and number of days
+			    const firstDay = new Date(year, month, 1).getDay();
+			    const daysInMonth = new Date(year, month + 1, 0).getDate();
+			    const daysInPrevMonth = new Date(year, month, 0).getDate();
+
+			    // Add previous month's trailing days
+			    for (let i = firstDay - 1; i >= 0; i--) {
+			        const dayElement = document.createElement('div');
+			        dayElement.className = 'calendar-day other-month';
+			        dayElement.textContent = daysInPrevMonth - i;
+			        calendarGrid.appendChild(dayElement);
+			    }
+
+			    // Add current month's days
+			    const today = new Date();
+			    for (let day = 1; day <= daysInMonth; day++) {
+			        const dayElement = document.createElement('div');
+			        dayElement.className = 'calendar-day';
+
+			        // Highlight today
+			        if (year === today.getFullYear() &&
+			            month === today.getMonth() &&
+			            day === today.getDate()) {
+			            dayElement.classList.add('today');
+			        }
+
+			        dayElement.textContent = day;
+			        calendarGrid.appendChild(dayElement);
+			    }
+
+			    // Add next month's leading days
+			    const totalCells = calendarGrid.children.length - 7; // Subtract header row
+			    const remainingCells = 42 - totalCells - 7; // 6 weeks * 7 days - header
+			    for (let day = 1; day <= remainingCells; day++) {
+			        const dayElement = document.createElement('div');
+			        dayElement.className = 'calendar-day other-month';
+			        dayElement.textContent = day;
+			        calendarGrid.appendChild(dayElement);
+			    }
+			}
+
+			// Navigation buttons
+			document.getElementById('prevMonth').addEventListener('click', () => {
+			    currentDate.setMonth(currentDate.getMonth() - 1);
+			    generateCalendar(currentDate.getFullYear(), currentDate.getMonth());
+			});
+
+			document.getElementById('nextMonth').addEventListener('click', () => {
+			    currentDate.setMonth(currentDate.getMonth() + 1);
+			    generateCalendar(currentDate.getFullYear(), currentDate.getMonth());
+			});
+
+			// Initialize calendar
+			generateCalendar(currentDate.getFullYear(), currentDate.getMonth());
+		</script>
+	</body>
+</html>
